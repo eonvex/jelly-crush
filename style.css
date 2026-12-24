@@ -1,0 +1,26 @@
+:root{--ink:#4a2433;--soft:#7a5262;--berry:#b8265a;--card:#fffdf9;--page:#fff3e4;--line:#f3d9c6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:18px/1.6 ui-rounded,"SF Pro Rounded",system-ui,sans-serif}
+a{color:var(--berry)}
+h1,h2,h3{line-height:1.2;text-wrap:balance}
+h2{font-size:1.5rem;color:var(--berry);margin:0 0 .6rem}
+h3{margin:.5rem 0 .2rem;font-size:1.15rem}
+p{margin:0 0 1rem}
+main{max-width:760px;margin:0 auto;padding:0 16px 48px}
+.hero{background:linear-gradient(#fff3e400 72%,var(--page)),url(kitchen.jpg) center 62%/cover;text-align:center;padding:36px 16px 56px}
+.hero h1{margin:0}
+.hero .title{width:min(440px,86vw);height:auto;display:block;margin:0 auto}
+.friends{display:flex;justify-content:center;align-items:flex-end;margin-top:-6px}
+.friends img{height:auto;width:19%;max-width:104px}
+.friends .big{width:38%;max-width:200px}
+.lead{font-size:1.3rem;font-weight:700;text-align:center;margin:0 auto 1.6rem;max-width:30ch}
+section{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:24px;margin:0 0 18px}
+section>:last-child{margin-bottom:0}
+.games{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;text-align:center}
+.games img{height:84px;width:auto;max-width:100%}
+.games p{font-size:1rem;margin:0}
+ul{margin:0 0 1rem;padding-left:1.2em}li{margin:.35rem 0}
+footer{text-align:center;color:var(--soft);font-size:1rem}
+.top{display:flex;align-items:center;gap:16px;padding:32px 0 20px}
+.top img{border-radius:18px}.top h1{margin:0;font-size:1.8rem}.top p{margin:0;color:var(--soft);font-size:1rem}
+@media(max-width:560px){.games{grid-template-columns:1fr;gap:22px}section{padding:20px}}
